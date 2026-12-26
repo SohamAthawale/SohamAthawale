@@ -2,7 +2,7 @@
 
 **AI engineer working on LLM evaluation and inference.** Melbourne, Australia.
 
-I measure whether models and AI systems really work, then make them run on limited hardware. I'm studying a Master's of Data Science at RMIT and working part-time as an AI and Automation Engineer at SoudCoh.
+I measure whether models and AI systems really work, then make them run on limited hardware. I'm studying a Master's of Data Science at RMIT and working part-time as an AI and Automation Developer at SoudCoh.
 
 [Portfolio](https://www.sohamathawale.com/) · [LinkedIn](https://www.linkedin.com/in/soham-athawale-536a05226/) · [Email](mailto:sohamathawale2003@gmail.com)
 
@@ -28,8 +28,8 @@ Experiments on Qwen4-35B-A3B across two GPUs. A maths adapter scored 258/561 aga
 
 ## Experience
 
-- **AI and Automation Engineer (part-time), SoudCoh** · Oct 2026 – present
-- **AI Automation Intern, Conversion Assist AI** · Jul 2026 – Sep 2026
+- **AI and Automation Developer (part-time), SoudCoh** · Oct 2026 – present
+- **Marketing and Agentic Automation Intern, Conversion Assist AI** · Jul 2026 – Sep 2026
 - **Information Technology Intern, HDFC Asset Management** · Sep 2025 – Dec 2025
 - **Information Technology Intern, HDFC Asset Management** · Jan 2025 – Jun 2025
 
